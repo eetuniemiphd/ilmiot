@@ -15,7 +15,7 @@ author: "Eetu Niemi"
 permalink: /artikkelit/mita-toimistopakoilla-haetaan/
 ---
 
-Nordeassa ollaan palaamassa viisipäiväiseen toimistotyöhön. Yhtiö kertoi henkilöstölleen 26. marraskuuta 2026, että nykyinen hybridityömalli saa väistyä ensi vuoden toukokuussa. Ammattiliitto Pron mukaan konsernissa vakiintunut kolmen lähi- ja kahden etäpäivän viikko vaihtuu 1.5.2027 käytäntöön, jossa säännöllinen etätyö ei lähtökohtaisesti enää ole mahdollista. Ylen mukaan tilapäiset poikkeukset ovat edelleen mahdollisia painavista syistä, mutta näitä syitä ei ole vielä tarkemmin eritelty. [(Pro 26.11.2026)][pro] · [Yle 26.11.2026][yle]
+Nordeassa ollaan palaamassa viisipäiväiseen toimistotyöhön. Yhtiö kertoi henkilöstölleen 26. marraskuuta 2026, että nykyinen hybridityömalli saa väistyä ensi vuoden toukokuussa. Ammattiliitto Pron mukaan konsernissa vakiintunut kolmen lähi- ja kahden etäpäivän viikko vaihtuu 1.5.2027 käytäntöön, jossa säännöllinen etätyö ei lähtökohtaisesti enää ole mahdollista. Ylen mukaan tilapäiset poikkeukset ovat edelleen mahdollisia painavista syistä, mutta näitä syitä ei ole vielä tarkemmin eritelty. [Pro 26.11.2026][pro] · [Yle 26.11.2026][yle]
 
 Ainakin monen suuren yrityksen osalta suunta näyttää olevan selvä: takaisin konttorille. Suomessa etätyökäytäntöjään ovat syksyllä 2026 kiristäneet ainakin OP Pohjola, Tieto ja Fennia. OP Pohjolan keskusyhteisön työntekijöiltä edellytetään vähintään puolta työajasta lähityönä. [Maaseudun Tulevaisuus 10.9.2026][op] · [MarkkinointiUutiset 18.9.2026][mu-etatyo] · [Yle 9.10.2026][yle-etatyo]
 
