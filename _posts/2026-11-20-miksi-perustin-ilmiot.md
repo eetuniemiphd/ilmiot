@@ -1,6 +1,6 @@
 ---
 title: "Miksi perustin Ilmiöt-julkaisun?"
-description: "Perustin Ilmiöt, koska uutisen jälkeen jää usein vielä selvitettävää ja osa aiheista jää kokonaan uutisoimatta. Julkaisen analyysejä ja päivittyviä seurantoja julkisten lähteiden pohjalta."
+description: "Miksi perustin Ilmiöt? Kokoan hajallaan olevaa tietoa ja selvitän ilmiöiden ja tapahtumien taustoja, syitä ja vaikutuksia artikkeleissa sekä päivittyvissä seurannoissa."
 content_type: "Julkaisusta"
 tags:
   - menetelmä

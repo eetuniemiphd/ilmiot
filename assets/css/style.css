@@ -368,3 +368,12 @@ h3 { font-size: clamp(1.3rem, 2vw, 1.62rem); }
   font-size: 1rem;
   line-height: 1.6;
 }
+
+img[src$="/toimistolle-paluun-intressit.svg"],
+img[src$="/tyoskentelymallin-vaikutukset.svg"] {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  display: block;
+  margin-inline: auto;
+}

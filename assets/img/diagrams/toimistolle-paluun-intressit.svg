@@ -1,0 +1,102 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1120" viewBox="0 0 840 1120" role="img" aria-labelledby="title desc">
+  <title id="title">Sama päätös, monta intressiä</title>
+  <desc id="desc">Kymmenen sidosryhmän mahdollisia intressejä työskentelypaikasta päätettäessä sekä ympäristövaikutukset.</desc>
+  <style>
+    text { font-family: Inter, Arial, sans-serif; }
+    .title { font-size: 34px; font-weight: 700; fill: #263d52; }
+    .header { font-size: 25px; font-weight: 600; fill: #ffffff; }
+    .label { font-size: 23px; font-weight: 700; fill: #263d52; }
+    .body { font-size: 23px; fill: #334155; }
+    .note { font-size: 19px; fill: #526170; }
+    .odd { fill: #e8eef3; }
+    .even { fill: #ffffff; stroke: #dce3ea; }
+  </style>
+
+  <rect width="840" height="1120" rx="16" fill="#f7f8fa"></rect>
+  <text x="420" y="55" text-anchor="middle" class="title">Sama päätös, monta intressiä</text>
+
+  <rect x="32" y="82" width="776" height="66" rx="10" fill="#263d52"></rect>
+  <text x="420" y="123" text-anchor="middle" class="header">Työskentelypaikkaa koskeva päätös</text>
+
+  <g transform="translate(32 170)">
+    <rect width="776" height="66" rx="7" class="odd"></rect>
+    <text x="18" y="40" class="label">Työntekijät</text>
+    <text x="286" y="27" class="body">Joustavuus, työrauha, aika,</text>
+    <text x="286" y="53" class="body">kustannukset ja luottamus</text>
+  </g>
+
+  <g transform="translate(32 246)">
+    <rect width="776" height="66" rx="7" class="even"></rect>
+    <text x="18" y="40" class="label">Uudet työntekijät</text>
+    <text x="286" y="27" class="body">Perehdytys, oppiminen</text>
+    <text x="286" y="53" class="body">ja verkostot</text>
+  </g>
+
+  <g transform="translate(32 322)">
+    <rect width="776" height="66" rx="7" class="odd"></rect>
+    <text x="18" y="40" class="label">Esihenkilöt</text>
+    <text x="286" y="27" class="body">Työn sujuminen, koordinointi</text>
+    <text x="286" y="53" class="body">ja päätösvalta</text>
+  </g>
+
+  <g transform="translate(32 398)">
+    <rect width="776" height="66" rx="7" class="even"></rect>
+    <text x="18" y="40" class="label">Ylin johto</text>
+    <text x="286" y="27" class="body">Tulos, kasvu, kilpailukyky,</text>
+    <text x="286" y="53" class="body">strategia ja yrityskulttuuri</text>
+  </g>
+
+  <g transform="translate(32 474)">
+    <rect width="776" height="66" rx="7" class="odd"></rect>
+    <text x="18" y="40" class="label">HR</text>
+    <text x="286" y="27" class="body">Rekrytointi, pysyvyys,</text>
+    <text x="286" y="53" class="body">hyvinvointi ja yhdenvertaisuus</text>
+  </g>
+
+  <g transform="translate(32 550)">
+    <rect width="776" height="66" rx="7" class="even"></rect>
+    <text x="18" y="40" class="label">Omistajat</text>
+    <text x="286" y="27" class="body">Kannattavuus, kustannukset</text>
+    <text x="286" y="53" class="body">ja yrityksen arvo</text>
+  </g>
+
+  <g transform="translate(32 626)">
+    <rect width="776" height="66" rx="7" class="odd"></rect>
+    <text x="18" y="40" class="label">Asiakkaat</text>
+    <text x="286" y="40" class="body">Palvelun saatavuus, hinta ja laatu</text>
+  </g>
+
+  <g transform="translate(32 702)">
+    <rect width="776" height="66" rx="7" class="even"></rect>
+    <text x="18" y="40" class="label">Työmarkkinajärjestöt</text>
+    <text x="286" y="27" class="body">Työsuhteen ehdot, sopimukset</text>
+    <text x="286" y="53" class="body">ja päätösvalta</text>
+  </g>
+
+  <g transform="translate(32 778)">
+    <rect width="776" height="66" rx="7" class="odd"></rect>
+    <text x="18" y="40" class="label">Kiinteistöala</text>
+    <text x="286" y="27" class="body">Tilakysyntä, vuokratulot</text>
+    <text x="286" y="53" class="body">ja kiinteistöjen arvo</text>
+  </g>
+
+  <g transform="translate(32 854)">
+    <rect width="776" height="66" rx="7" class="even"></rect>
+    <text x="18" y="27" class="label">Kaupungit ja</text>
+    <text x="18" y="53" class="label">paikalliset yritykset</text>
+    <text x="286" y="27" class="body">Asiakasvirrat, elinvoima,</text>
+    <text x="286" y="53" class="body">verotulot ja liikenne</text>
+  </g>
+
+  <rect x="32" y="940" width="776" height="92" rx="9" fill="#e6eee5"></rect>
+  <text x="50" y="974" class="label">Ympäristövaikutukset</text>
+  <text x="50" y="1007" class="body">Työmatkat, päästöt, energiankulutus ja toimitilojen käyttö</text>
+
+  <text x="420" y="1070" text-anchor="middle" class="note">
+    Intressit voivat olla yhteisiä tai ristiriitaisia.
+  </text>
+  <text x="420" y="1095" text-anchor="middle" class="note">
+    Ne eivät sellaisenaan osoita päätösten motiiveja.
+  </text>
+</svg>
